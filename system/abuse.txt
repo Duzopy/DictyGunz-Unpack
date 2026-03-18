@@ -1,0 +1,27 @@
+1,http://
+1,www.
+1,.com.br
+1,rel7.com
+1,uni7.net
+1,UnitedGunz
+1,SystemGunz
+1,Sytem
+1,Lixo
+1,Derrubar
+1,Hackiar
+1,fdp
+1,fddp
+1,corno
+1,me da
+2,lI
+2,Il
+2,ll
+2,II
+2,__
+2,(
+2,)
+2,///
+2,|
+2, 
+2, 
+END
